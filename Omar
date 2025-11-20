@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>I love Malak Mansour</title>
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg,#ffe6f0,#fff0f5);
+  font-family: Arial;
+}
+.message {
+  font-size: 60px;
+  font-weight: bold;
+  color: #d6336c;
+  z-index: 2;
+}
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 30px;
+  animation: float 6s linear infinite;
+}
+@keyframes float {
+  from {transform: translateY(0); opacity:1;}
+  to {transform: translateY(-110vh); opacity:0;}
+}
+</style>
+</head>
+<body>
+<div class="message">i love malak mansour</div>
+<script>
+setInterval(() => {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random()*100 + "vw";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+},300);
+</script>
+</body>
+</html>
